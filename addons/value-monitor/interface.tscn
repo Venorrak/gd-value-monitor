@@ -1,0 +1,24 @@
+[gd_scene format=3 uid="uid://buqarv0kymqrr"]
+
+[ext_resource type="Texture2D" uid="uid://csjujofdpsw2b" path="res://assets/icon.svg" id="1_1l3tr"]
+[ext_resource type="Script" uid="uid://bkjoiopceapnd" path="res://addons/value-monitor/interface.gd" id="1_acq7k"]
+
+[node name="Interface" type="Control" unique_id=1232001498]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_acq7k")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=630649973]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=1974796558]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+texture = ExtResource("1_1l3tr")
